@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <h1>Випадкові дані</h1>
+
+    <div class="controls">
+        <label for="interval">Інтервал, мс:</label>
+        <input type="number" id="interval" value="1000" min="100" step="100">
+        <button id="start">Старт</button>
+        <button id="stop" disabled>Стоп</button>
+    </div>
+    <p id="msg"></p>
+
+    <div id="out"></div>
+
+    <script src="main.js"></script>
+</body>
+</html>
