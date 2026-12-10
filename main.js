@@ -11,18 +11,15 @@ let timer;
 let table;
 let number;
 
-// випадковий елемент масиву
 function randomItem(array) {
   const index = Math.floor(Math.random() * array.length);
   return array[index];
 }
 
-// випадкове число від 0 до 100
 function randomNumber() {
   return Math.floor(Math.random() * 101);
 }
 
-// додавання нового рядка
 function addRow() {
   number = number + 1;
 
@@ -40,7 +37,6 @@ function addRow() {
   row.insertCell().textContent = randomNumber();
 }
 
-// кнопка "Старт"
 function start() {
   const interval = Number(input.value);
 
@@ -61,7 +57,6 @@ function start() {
   stopButton.disabled = false;
 }
 
-// кнопка "Стоп"
 function stop() {
   clearInterval(timer);
 
